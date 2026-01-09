@@ -1,1 +1,1 @@
-Rabikant yani ke mein chutiya hu .
+teri dadi ki chudo
